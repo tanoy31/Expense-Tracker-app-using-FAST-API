@@ -1,8 +1,7 @@
-
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker, declarative_base
 
-SQLALCHEMY_DATABASE_URL = "postgresql+psycopg://postgres.dkarynxghyumklaxlpze:YOUR_NEW_PASSWORD@aws-0-ap-southeast-1.pooler.supabase.com:5432/postgres"
+SQLALCHEMY_DATABASE_URL = "postgresql+psycopg://YOUR_DATABASE_URL"
 
 engine = create_engine(SQLALCHEMY_DATABASE_URL)
 
